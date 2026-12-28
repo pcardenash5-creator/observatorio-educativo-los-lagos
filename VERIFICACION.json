@@ -13,22 +13,24 @@
   "portal_javascript_syntax": "passed",
   "deployment_workflow": "official GitHub Pages actions; site/ artifact",
   "github_published": true,
-  "pending": [
-    "ace_github_pages_deployment"
-  ],
+  "pending": [],
   "destination_repository": "pcardenash5-creator/observatorio-educativo-los-lagos",
   "repository_visibility": "public",
   "deployment_trigger": "push main: site/** or .github/workflows/pages.yml; workflow_dispatch",
   "publication_authorized": true,
   "website": "https://pcardenash5-creator.github.io/observatorio-educativo-los-lagos/",
-  "deployed_commit_sha": "ce1c93607e8c531345ebcad40c0260da29f4deb2",
-  "github_actions_run_id": 45487146004,
+  "deployed_commit_sha": "e80d9ed492ac8ebf98314f924aa34a908c9c5952",
+  "github_actions_run_id": 52358271365,
   "deployment_result": "success",
   "browser_validation": {
-    "dashboards_loaded": 8,
+    "dashboards_loaded": 9,
     "dashboard_load_errors": 0,
     "institutional_logos_visible": true,
-    "trayectorias_general_and_epja": "passed"
+    "trayectorias_general_and_epja": "passed",
+    "ace_opened_from_portal": true,
+    "ace_initial_unique_rbd": 755,
+    "ace_initial_records": 928,
+    "all_previous_dashboards_loaded": true
   },
   "previous_dashboards_unchanged": 8,
   "ace": {
@@ -81,10 +83,18 @@
         "both_institutional_logos_loaded": true,
         "complete_csv_matches_source_all_fields": true,
         "filtered_csv_matches_source": true,
-        "blank_codes_preserved_in_csv": 490
+        "blank_codes_preserved_in_csv": 490,
+        "public_navigation_all_nine_dashboards": true,
+        "public_ace_opened_from_portal": true
       }
     },
     "previous_deployment_commit": "ce1c93607e8c531345ebcad40c0260da29f4deb2",
-    "deployment_result": "pending"
-  }
+    "deployment_result": "success",
+    "github_actions_run_id": 52358271365,
+    "deployed_commit_sha": "e80d9ed492ac8ebf98314f924aa34a908c9c5952",
+    "public_dataset_publication_authorized": true,
+    "authorization_date": "2026-12-28",
+    "resource_urls_versioned": true
+  },
+  "new_ace_dataset_publication_authorized": true
 }
