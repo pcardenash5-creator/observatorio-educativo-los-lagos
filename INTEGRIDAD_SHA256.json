@@ -2,7 +2,7 @@
   "source_version": 10,
   "source_commit": "488fd4344f7dc9c5630d5cbbde070a64bf2a1098",
   "sha256": {
-    "site/app.js": "565cf648a47900df21be07bce689cb25be990788d0d3def00450b24f8e4618b5",
+    "site/app.js": "638746724a0327aa5540f72b1c0d673a063937a2dbe6a880034beb39fa914915",
     "site/assets/fonts/gobcl-bold.woff": "9a9ef1c5725b1f1a81b03761bbd8dd21bc3a785f43db56608948992ebd8ecaf9",
     "site/assets/fonts/gobcl-light.woff": "03fc581800993e0353db0c0712c6f77bc96bb1f4f6e70a9ed3821e08a12b0d27",
     "site/assets/fonts/gobcl-regular.woff": "8d75c74bfe4b1b78cd71de0558e759b994e1c090de52797dd7212a9c5b51533e",
@@ -10,7 +10,7 @@
     "site/assets/logo-seremi-educacion-los-lagos.png": "577e77c7a78ea2875fda9e88acafc677512a09724999f0385fb52e70b7ad411b",
     "site/branding.css": "0cdb3f3afd1370d8c4bf8fde2035f0ea47d49b40309edc6086cbec121ab0a2b6",
     "site/favicon.svg": "7af87058b9d16355fc84389835dcceca386fb574b517729125e5818c8474c88f",
-    "site/index.html": "aecb8dc711547c1aa83527878f8b84c64b630100925cd693113992a7945fde97",
+    "site/index.html": "b0abe3c1c0b9fc61d2779c9c935f5f344b548aea82cb419a9812f089e804771a",
     "site/modern.css": "964bc02f7f8a531eedbda177c665814ddbd74f9da1f32251455d3cf35c2c0cce",
     "site/paneles/ado.html": "d350466c73d1d6b6641a82d6c62d527e3f8f432cee373c9c15ea598333399b39",
     "site/paneles/asistencia.html": "3baae13822f4e080fd2be6c2844e1797a0360c8fc9fdcc05ccf591aeeca5a72d",

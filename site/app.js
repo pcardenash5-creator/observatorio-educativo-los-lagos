@@ -198,7 +198,7 @@
     $('tab-' + id).focus();
   });
   window.addEventListener('hashchange', route);
-  fetch('./summary.json').then(response => {
+  fetch('./summary.json?v=20261228-ace').then(response => {
     if (!response.ok) throw new Error('Summary unavailable');
     return response.json();
   }).then(drawSummary).catch(() => {
