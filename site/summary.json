@@ -1,5 +1,5 @@
 {
-  "asof": "2026-11-24",
+  "asof": "2026-12-28",
   "emtp": {
     "total": 2629,
     "graduates": 4666,
@@ -226,6 +226,38 @@
       {
         "name": "Palena",
         "value": 457
+      }
+    ]
+  },
+  "ace": {
+    "total": 755,
+    "records": 928,
+    "basic_records": 755,
+    "media_records": 173,
+    "categorized_records": 438,
+    "uncategorized_records": 490,
+    "year": 2026,
+    "initial_year": 2025,
+    "territory": "DEPROV",
+    "universe": "RBD únicos de la planilla aportada; categorías separadas por nivel",
+    "source": "Categorizacion_ACE_con_nombres(1).xlsx",
+    "source_sha256": "0c6220d812d2a0b184b3b42c4c3087635f5c59a6f995e9a138e51bd920fc70d7",
+    "provinces": [
+      {
+        "name": "Chiloé",
+        "value": 231
+      },
+      {
+        "name": "Llanquihue",
+        "value": 323
+      },
+      {
+        "name": "Osorno",
+        "value": 175
+      },
+      {
+        "name": "Palena",
+        "value": 26
       }
     ]
   }

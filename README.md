@@ -2,7 +2,7 @@
 
 [Abrir el Observatorio publicado](https://pcardenash5-creator.github.io/observatorio-educativo-los-lagos/)
 
-Versión preparada para GitHub Pages a partir de la versión 10 del Observatorio, publicada el 24 de noviembre de 2026. Los veinte archivos originales del sitio se conservan idénticos. No se modifican las bases integradas, cálculos, filtros, diseño, logotipos ni avisos institucionales.
+Observatorio publicado en GitHub Pages, a partir de la versión 10 migrada el 24 de noviembre de 2026. El 28 de diciembre de 2026 se incorpora el noveno dashboard: categorías de desempeño ACE 2026. Los ocho dashboards anteriores se conservan idénticos; el portal se actualiza para incorporar la nueva categoría. Se preservan ambos logotipos y el aviso institucional.
 
 **Estado de la migración:** Observatorio publicado en GitHub Pages y repositorio público, con publicación autorizada. Los cambios de site/ en main se despliegan automáticamente; también se puede ejecutar el flujo manualmente.
 
@@ -16,6 +16,7 @@ Versión preparada para GitHub Pages a partir de la versión 10 del Observatorio
 6. Asistencia escolar 2022–2025.
 7. Convivencia y bienestar educativo.
 8. Trayectorias educativas 2026: Educación General y EPJA como universos separados.
+9. Categorías de desempeño ACE 2026: Básica y Media, territorio y dependencia, listado de establecimientos, ficha directa por RBD y fuentes.
 
 Los archivos del portal y los dashboards están en `site/`. Sus rutas relativas permiten publicarlos en la dirección de un proyecto de GitHub Pages, manteniendo navegación, apertura individual, descarga HTML y exportaciones de cada panel.
 
@@ -33,7 +34,7 @@ El sitio no requiere instalación de paquetes, compilación ni claves de acceso 
 
 Modificar los archivos necesarios dentro de `site/` y enviar los cambios a `main`; el flujo los publica automáticamente. Los cambios que solo afectan documentación no generan otro despliegue. Si solo cambia una base o dashboard, comprobar que las cifras de portada y `site/summary.json` sigan correspondiendo al mismo universo y corte. Conservar Educación General y EPJA por separado y las notas metodológicas de cada fuente.
 
-Este paquete es una copia independiente. Las ediciones posteriores del Observatorio en Sites no se sincronizan automáticamente con GitHub. Tras completar la migración, se debe establecer cuál será el repositorio principal de mantenimiento.
+Este repositorio mantiene la publicación de GitHub Pages. Las ediciones de la publicación anterior en Sites no se sincronizan automáticamente con GitHub.
 
 ## Uso institucional y acceso
 
@@ -45,10 +46,21 @@ El aviso de uso interno declara la finalidad del instrumento; no es un control d
 
 - Copia de la versión 10 del Observatorio.
 - Commit de origen: `488fd4344f7dc9c5630d5cbbde070a64bf2a1098`.
-- `INTEGRIDAD_SHA256.json` registra el SHA-256 de los veinte archivos originales, todos copiados sin cambios.
+- `INTEGRIDAD_SHA256.json` conserva las huellas de los veinte archivos de la migración original y registra las huellas actuales, incluyendo la incorporación ACE. Se modifican únicamente cuatro archivos de portal y se añade el panel ACE; los ocho paneles previos conservan sus huellas.
 - `VERIFICACION.json` registra los controles realizados sobre el paquete.
 - `ASSETS.md` documenta los logos y la tipografía GobCL.
 - No se incluyen credenciales, el historial Git ni la configuración de alojamiento de Sites.
+
+
+## Categorías de desempeño ACE 2026
+
+La fuente es `Categorizacion_ACE_con_nombres(1).xlsx`, aportada por el usuario, hojas `CD Bás` y `CD Med`. El archivo de origen permanece sin modificaciones; su SHA-256 es `0c6220d812d2a0b184b3b42c4c3087635f5c59a6f995e9a138e51bd920fc70d7`.
+
+La base contiene 755 RBD únicos y 928 registros RBD–nivel: 755 de Básica y 173 de Media. Los 173 RBD de Media también figuran en Básica. Las categorías originales se conservan: 1 = Alto, 2 = Medio, 3 = Medio Bajo, 4 = Insuficiente; el valor vacío se etiqueta «Sin categoría», con código original vacío al exportar. Hay 438 registros con categoría y 490 sin ella. Los conteos y porcentajes iniciales concuerdan con el resumen almacenado en el Excel.
+
+Filtros: DEPROV, comuna, dependencia, nivel y categoría; búsqueda por RBD o nombre. La ficha por RBD consulta la base completa de forma independiente. Los porcentajes incluyen registros sin categoría y diferencian los denominadores de cada nivel. AGNO_INICIAL 2025 no se utiliza como serie histórica. No se añaden cursos ni entidades sostenedoras individuales porque no existen en la fuente. La DEPROV almacenada en la columna K se contrastó con la tabla de comunas de la misma planilla; Hualaihué corresponde a Llanquihue.
+
+El nuevo HTML incluye datos, tipografía GobCL y ambos logos; funciona individualmente y permite descargar CSV de la selección, tabla territorial, ficha o base completa. El libro XLSX original no se publica como archivo adicional.
 
 ## Documentación oficial
 

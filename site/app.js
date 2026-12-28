@@ -9,6 +9,8 @@
     asistencia: { title: 'Asistencia escolar 2022–2025', path: './paneles/asistencia.html', filename: 'Dashboard_Asistencia_Escolar_Los_Lagos_2022_2025.html', caption: 'Serie 2022–2025 · Vista inicial anual 2025 · Registros disponibles: cobertura parcial por niveles y cursos' },
     convivencia: { title: 'Convivencia y bienestar educativo', path: './paneles/convivencia-bienestar.html', filename: 'Dashboard_Convivencia_Bienestar_Los_Lagos.html', caption: 'IDPS 2025 e historia · SIE ene–sep 2025–2026, preliminar · Avisos SEREMI al 22/10/2026 · Fuentes independientes' },
     trayectorias: { title: 'Trayectorias educativas 2026', path: './paneles/trayectorias.html', filename: 'Observatorio_Trayectorias_Educativas_Los_Lagos_2026_v2.html', caption: '3.er reporte 2026 · Corte SIGE 30/09/2026 · Educación General y EPJA: universos separados · Asistencia, permanencia y revinculación' }
+,
+    ace: { title: 'Categorías de desempeño ACE 2026', path: './paneles/categorizacion-ace.html', filename: 'Dashboard_Categorizacion_ACE_Los_Lagos_2026.html', caption: 'ACE 2026 · Básica y Media · AGNO_INICIAL 2025 · Registros por nivel y RBD únicos diferenciados' }
   };
   const $ = id => document.getElementById(id);
   const viewer = $('viewer');

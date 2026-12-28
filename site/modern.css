@@ -350,3 +350,18 @@ h2{font-size:28px;font-weight:700;letter-spacing:-.4px;margin-top:8px}
 .card-trayectorias .open-panel{font-size:1rem}
 @media(max-width:1100px){.card-convivencia .card-data{grid-template-columns:1fr;gap:20px}.card-convivencia .mini-chart{border-left:0;border-top:1px solid var(--line);padding:17px 0 0}.card-convivencia .coverage-detail{width:100%;margin-left:18px}}
 @media(max-width:800px){.card-trayectorias .card-data{grid-template-columns:1fr;gap:18px}.card-trayectorias .mini-chart{border-left:0;border-top:1px solid var(--line);padding:17px 0 0}.card-trayectorias .chart-row{grid-template-columns:76px minmax(10px,1fr) 48px}}
+
+/* ACE: categorías por nivel y RBD únicos, según la planilla aportada. */
+.card-ace{--accent:#315aa0;--tint:#f0f5fc;grid-column:1/-1}
+.ace-dot{background:#315aa0}
+.card-ace h3,.card-ace .card-description{min-height:0}
+.card-ace .card-description{max-width:980px;font-size:1rem}
+.card-ace .period-tag{flex-wrap:wrap;font-size:.875rem}
+.card-ace .card-data{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:25px}
+.card-ace .snapshot-label,.card-ace .snapshot>span,.card-ace .card-footnote,.card-ace .coverage-detail{font-size:.8125rem}
+.card-ace .snapshot>span+span{margin-top:8px}
+.card-ace .chart-heading{font-size:.75rem;letter-spacing:.4px}
+.card-ace .chart-row{grid-template-columns:86px minmax(12px,1fr) 45px;font-size:.875rem}
+.card-ace .coverage-detail{margin-left:auto}
+.card-ace .open-panel{font-size:1rem}
+@media(max-width:800px){.card-ace .card-data{grid-template-columns:1fr;gap:18px}.card-ace .mini-chart{border-left:0;border-top:1px solid var(--line);padding:17px 0 0}.card-ace .coverage-detail{width:100%;margin-left:0}}

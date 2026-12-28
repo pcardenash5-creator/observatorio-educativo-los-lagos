@@ -1,16 +1,21 @@
 {
   "source_version": 10,
   "source_commit": "488fd4344f7dc9c5630d5cbbde070a64bf2a1098",
-  "original_files_unchanged": 20,
-  "dashboards": 8,
-  "local_resource_links_checked": 27,
+  "original_files_unchanged": 16,
+  "dashboards": 9,
+  "local_resource_links_checked": {
+    "migration": 27,
+    "ace": "embedded logos, fonts, data and script; relative portal navigation"
+  },
   "relative_project_paths": true,
   "institutional_logos_preserved": true,
   "internal_use_notice_preserved": true,
   "portal_javascript_syntax": "passed",
   "deployment_workflow": "official GitHub Pages actions; site/ artifact",
   "github_published": true,
-  "pending": [],
+  "pending": [
+    "ace_github_pages_deployment"
+  ],
   "destination_repository": "pcardenash5-creator/observatorio-educativo-los-lagos",
   "repository_visibility": "public",
   "deployment_trigger": "push main: site/** or .github/workflows/pages.yml; workflow_dispatch",
@@ -24,5 +29,62 @@
     "dashboard_load_errors": 0,
     "institutional_logos_visible": true,
     "trayectorias_general_and_epja": "passed"
+  },
+  "previous_dashboards_unchanged": 8,
+  "ace": {
+    "incorporated": "2026-12-28",
+    "source": "Categorizacion_ACE_con_nombres(1).xlsx",
+    "source_sha256": "0c6220d812d2a0b184b3b42c4c3087635f5c59a6f995e9a138e51bd920fc70d7",
+    "records": 928,
+    "unique_rbd": 755,
+    "basic_records": 755,
+    "media_records": 173,
+    "records_with_category": 438,
+    "records_without_category": 490,
+    "original_workbook_modified": false,
+    "counts_reconciled_to_workbook_summary": true,
+    "cached_deprov_reconciled_to_source_mapping": true,
+    "hualaihue_deprov": "LLANQUIHUE",
+    "categories_and_original_fields_preserved": true,
+    "validation": {
+      "data_integrity": "passed",
+      "source_sha256": "0c6220d812d2a0b184b3b42c4c3087635f5c59a6f995e9a138e51bd920fc70d7",
+      "source_rows_compared": 928,
+      "unique_rbd": 755,
+      "previous_summaries_unchanged": 8,
+      "cards": 9,
+      "frames": 9,
+      "no_duplicate_ids": true,
+      "embedded_logos_exact": true,
+      "javascript_syntax": "passed",
+      "browser": {
+        "portal_opened_new_panel": true,
+        "initial_counts": [
+          755,
+          928,
+          438,
+          490
+        ],
+        "media_category_counts": [
+          8,
+          112,
+          38,
+          2,
+          13
+        ],
+        "hualaihue_llanquihue_records": 23,
+        "hualaihue_unique_rbd": 20,
+        "school_lookup_independent_of_filters": true,
+        "empty_selection_handled": true,
+        "record_pagination": true,
+        "territory_dependency_table": true,
+        "both_institutional_logos_loaded": true,
+        "complete_csv_matches_source_all_fields": true,
+        "filtered_csv_matches_source": true,
+        "blank_codes_preserved_in_csv": 490
+      }
+    },
+    "previous_deployment_commit": "ce1c93607e8c531345ebcad40c0260da29f4deb2",
+    "deployment_result": "pending"
   }
 }
